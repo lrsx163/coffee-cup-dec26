@@ -7,6 +7,7 @@ competition "What an Empty Coffee Cup Would Text You at 3 PM".
 
 import os
 
+# The mug's single text: possessive, specific, and faintly threatening.
 TEXT = (
     "it's 3pm, your mug is EMPTY, and you refilled the WATER BOTTLE "
     "first?? i made you a person at 8:47. i can unmake you by 3:05. "
